@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# XGBoost
+*.json
+*.model
+*.ubj
+
+# Data
+*.csv
+*.parquet
+*.h5
+*.hdf5
+data/raw/
+data/processed/
+
+# Models (except directory structure)
+models/*.pt
+models/*.pth
+models/*.json
+models/*.pkl
+
+# Results
+results/*.png
+results/*.pdf
+results/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# System
+.DS_Store
+Thumbs.db
